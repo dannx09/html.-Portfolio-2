@@ -1,0 +1,25 @@
+p {
+  font-family: Geomini;
+  font-weight: 600;
+  color: whitesmoke;
+  text-align: centre;
+}
+img {
+  width: 100%;
+  height: 200px;
+  border: 5px solid white;
+}
+h1 {
+  font-family: Libre Baskerville;
+  text-shadow: 4px 4px 5px cadetblue;
+  color: whitesmoke;
+  text-align: centre;
+  text-transform: uppercase;
+}
+html {
+  background-color: #001621;
+}
+div {
+  width: 50%;
+  margin-left: 25%;
+}
